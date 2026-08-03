@@ -23,3 +23,18 @@ function addStudent() {
     }
 
 }
+
+
+function writePost() {
+
+    let title = document.getElementById("postTitle").value;
+    let content = document.getElementById("postContent").value;
+
+    if(title === "" || content === "") {
+        alert("제목과 내용을 입력하세요.");
+    }
+    else {
+        alert("게시글 작성 완료");
+    }
+
+}
